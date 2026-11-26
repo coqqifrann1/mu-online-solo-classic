@@ -195,10 +195,10 @@ MaxStatPoint_AL2=32767
 MaxStatPoint_AL3=32767
 
 ; Points gained per level per class
-DWLevelUpPoint=5
-DKLevelUpPoint=5
-FELevelUpPoint=5
-MGLevelUpPoint=7
+DWLevelUpPoint=500
+DKLevelUpPoint=500
+FELevelUpPoint=500
+MGLevelUpPoint=700
 
 ; Additional points gained per reset if character is 2nd class (SM, BK, ME, MG)
 PlusStatPoint=1
@@ -210,7 +210,7 @@ PlusStatPoint=1
 CharacterCreateSwitch=1
 
 ; Minimum Level required to create MG
-MGCreateLevel_AL0=220
+MGCreateLevel_AL0=2
 MGCreateLevel_AL1=220
 MGCreateLevel_AL2=220
 MGCreateLevel_AL3=220
